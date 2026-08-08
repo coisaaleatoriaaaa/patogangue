@@ -6437,6 +6437,10 @@ if game.PlaceId == 3541987450 or game.PlaceId == 5208655184 or game.PlaceId == 1
                     ['Lava Flower'] = 1;
                     ['Scroom'] = 2;
                 },
+
+                ['Sahur'] = {
+                    ['Scroom'] = 1
+                },
     
                 ['Bone Growth'] = {
                     ['Trote'] = 1,
